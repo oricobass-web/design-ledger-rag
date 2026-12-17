@@ -1,0 +1,23 @@
+# Per-installation data. Keep public synthetic test fixtures outside these directories.
+.local/
+data/
+snapshots/
+exports/
+indexes/
+logs/
+config.local.*
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
